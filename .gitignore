@@ -1,0 +1,7 @@
+/work/
+/generated/
+/dist/
+/packed/
+/.local/
+__pycache__/
+*.pyc

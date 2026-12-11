@@ -1,0 +1,85 @@
+{
+  "format": "ghostline-character",
+  "version": 1,
+  "id": "imani_bell",
+  "name": "Imani “Hush” Bell",
+  "revision": 13,
+  "template": "female_average_npc",
+  "namespace": "mod\\characters\\imani_bell",
+  "catalogue": {
+    "format": "ghostline-items",
+    "version": 1,
+    "sources": {
+      "clothing_source_identity": "14807ea05db00c3b098cfdc9b7bacf4aa54fe1e55fe0729789f01b9562517259",
+      "game_version": "2.5",
+      "language": "en-us",
+      "props_names_file": "usedhashes.kark",
+      "props_prefixes": "[\"base\\\\environment\\\\\",\"ep1\\\\environment\\\\\",\"base\\\\items\\\\\",\"ep1\\\\items\\\\\",\"base\\\\gameplay\\\\devices\\\\\",\"ep1\\\\gameplay\\\\devices\\\\\",\"base\\\\meshes\\\\\",\"ep1\\\\meshes\\\\\",\"base\\\\props\\\\\",\"ep1\\\\props\\\\\",\"base\\\\prefabs\\\\\",\"ep1\\\\prefabs\\\\\"]",
+      "props_source_identity": "14807ea05db00c3b098cfdc9b7bacf4aa54fe1e55fe0729789f01b9562517259",
+      "tweak_names_file": "tweakdbstr.kark",
+      "tweakdb_file": "tweakdb_ep1.bin"
+    },
+    "identity": "b0dd4f9e63a45315e76a3f2e949623fb1043d0eaee7e54860ca6412ac53195ea"
+  },
+  "appearances": [
+    {
+      "id": "default",
+      "name": "Default",
+      "choices": {
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#armsCustomizationOptions/9": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#armsCustomizationOptions/9/definitions/10",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#bodyCustomizationOptions/0": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#bodyCustomizationOptions/0/definitions/10",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#bodyCustomizationOptions/72": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#bodyCustomizationOptions/72/definitions/10",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/11": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/11/options/2",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/184": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/184/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/186": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/186/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/200": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/200/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/205": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/205/options/1",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/207": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/207/definitions/10",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/258": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/258/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/42": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/42/options/43",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/6": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/6/definitions/10",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/86": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/86/definitions/5"
+      },
+      "equipment": {
+        "Clo_Feet": "base\\gameplay\\items\\equipment\\feet\\player_feet_item.ent#s1_casual_01_old_02_&Female",
+        "Clo_InnerChest": "base\\characters\\garment\\light_crowd\\torso\\t1_004_wa_tshirt__shortsleeve_lc.ent#",
+        "Clo_Legs": "base\\gameplay\\items\\equipment\\legs\\player_legs_item.ent#l1_pants_02_old_02_&Female",
+        "Clo_OuterChest": "base\\gameplay\\items\\equipment\\torso\\player_outer_torso_item.ent#t2_jacket_07_basic_01_&Female&TPP"
+      },
+      "shapes": {
+        "ears": 3,
+        "eyes": 4,
+        "jaw": 5,
+        "nose": 6
+      },
+      "native_head": "head_h0_028_wa_b__young",
+      "skin_tone": "05_bl_espresso",
+      "mesh_overrides": {
+        "5656316555293033813": {
+          "appearance": "teal"
+        }
+      }
+    }
+  ],
+  "active_appearance": "default",
+  "identity": {
+    "record": "Character.imani_bell",
+    "display_name": "",
+    "voice_tag": "",
+    "affiliation": ""
+  },
+  "loadout": [
+    "item:129218226825"
+  ],
+  "ai": {
+    "profile": "cyberpsycho_netrunner",
+    "action_map": "",
+    "archetype_data": "",
+    "attitude_group": "",
+    "reaction_preset": "",
+    "rarity": "",
+    "power_level": null,
+    "health_multiplier": null
+  },
+  "refit_clothing": true
+}

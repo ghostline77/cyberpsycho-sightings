@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "export_batch": "20261211T114102Z",
+  "local_outputs_relative_to_repo": "../character-builder/work/reexports/20261211T114102Z/exports",
+  "validation": "All six exported project snapshots match the tracked character inputs. Native resource readback passed. In-game checks are pending.",
+  "characters": [
+    {
+      "id": "mateo_rivas",
+      "revision": 19,
+      "source_sha256": "4a630535f7ffa86cefd9fead63d8b909845c898517b21f7a885e2d61b8d8037a",
+      "job": 274,
+      "verified_resources": 22,
+      "warnings": [
+        "In-game appearance, deformation and fit still require verification"
+      ]
+    },
+    {
+      "id": "mara_voss",
+      "revision": 16,
+      "source_sha256": "02b586974525d44cc000f8e6c179dc4eb4405ff4021f04dd541ba412be01ce96",
+      "job": 275,
+      "verified_resources": 11,
+      "warnings": [
+        "In-game appearance, deformation and fit still require verification"
+      ]
+    },
+    {
+      "id": "imani_bell",
+      "revision": 13,
+      "source_sha256": "a319312c8a595649473d57bd8d0352a84624df84a08ae6fc0364c7a7824ef707",
+      "job": 276,
+      "verified_resources": 16,
+      "warnings": [
+        "In-game appearance, deformation and fit still require verification"
+      ]
+    },
+    {
+      "id": "leon_navarro",
+      "revision": 9,
+      "source_sha256": "305e45e88ef695a430af26b81db1202ca21a109f8b70821e3a66a32e2daf354c",
+      "job": 277,
+      "verified_resources": 14,
+      "warnings": [
+        "In-game appearance, deformation and fit still require verification"
+      ]
+    },
+    {
+      "id": "ruth_okonkwo",
+      "revision": 9,
+      "source_sha256": "8ac9bd2c6650a06441f647be2387cdd69e3024b55f3ce09e032e77008250b336",
+      "job": 278,
+      "verified_resources": 13,
+      "warnings": [
+        "In-game appearance, deformation and fit still require verification"
+      ]
+    },
+    {
+      "id": "elias_mercer",
+      "revision": 13,
+      "source_sha256": "016f8e5b134dd9c54e14dc2ba89d1bed7d0d962d5c59037ceaaf7a5e7cfb5887",
+      "job": 279,
+      "verified_resources": 15,
+      "warnings": [
+        "In-game appearance, deformation and fit still require verification"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "format": "ghostline-character",
+  "version": 1,
+  "id": "leon_navarro",
+  "name": "Leon “Receipt” Navarro",
+  "revision": 9,
+  "template": "male_average_npc",
+  "namespace": "mod\\characters\\leon_navarro",
+  "catalogue": {
+    "format": "ghostline-items",
+    "version": 1,
+    "sources": {
+      "clothing_source_identity": "14807ea05db00c3b098cfdc9b7bacf4aa54fe1e55fe0729789f01b9562517259",
+      "game_version": "2.5",
+      "language": "en-us",
+      "props_names_file": "usedhashes.kark",
+      "props_prefixes": "[\"base\\\\environment\\\\\",\"ep1\\\\environment\\\\\",\"base\\\\items\\\\\",\"ep1\\\\items\\\\\",\"base\\\\gameplay\\\\devices\\\\\",\"ep1\\\\gameplay\\\\devices\\\\\",\"base\\\\meshes\\\\\",\"ep1\\\\meshes\\\\\",\"base\\\\props\\\\\",\"ep1\\\\props\\\\\",\"base\\\\prefabs\\\\\",\"ep1\\\\prefabs\\\\\"]",
+      "props_source_identity": "14807ea05db00c3b098cfdc9b7bacf4aa54fe1e55fe0729789f01b9562517259",
+      "tweak_names_file": "tweakdbstr.kark",
+      "tweakdb_file": "tweakdb_ep1.bin"
+    },
+    "identity": "b0dd4f9e63a45315e76a3f2e949623fb1043d0eaee7e54860ca6412ac53195ea"
+  },
+  "appearances": [
+    {
+      "id": "default",
+      "name": "Default",
+      "choices": {
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#armsCustomizationOptions/6": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#armsCustomizationOptions/6/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#bodyCustomizationOptions/0": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#bodyCustomizationOptions/0/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/11": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/11/options/7",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/164": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/164/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/166": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/166/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/180": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/180/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/311": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/311/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/42": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/42/options/7",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/50": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/50/definitions/7",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/6": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/6/definitions/0"
+      },
+      "equipment": {
+        "Clo_Accessories": "base\\characters\\garment\\citizen_formal\\item\\i1_021_slot__laptop_bag\\i1_021_ma_slot__laptop_bag.mesh#leather",
+        "Clo_Feet": "base\\gameplay\\items\\equipment\\feet\\player_feet_item.ent#s1_boots_02_old_02_&Male",
+        "Clo_InnerChest": "base\\characters\\garment\\citizen_casual\\torso\\t1_037_ma_tshirt__basic_tshirt.ent#",
+        "Clo_Legs": "base\\gameplay\\items\\equipment\\legs\\player_legs_item.ent#l1_pants_06_old_03_&Male",
+        "Clo_OuterChest": "base\\characters\\garment\\citizen_casual\\torso\\t2_006_hood__loose\\t2_006_ma_hood__loose_off.mesh#yellow_plaid"
+      },
+      "shapes": {
+        "ears": 4,
+        "eyes": 5,
+        "jaw": 7,
+        "nose": 15
+      },
+      "native_head": "head_h0_727_ma_c__young",
+      "skin_tone": "03_ca_senna"
+    }
+  ],
+  "active_appearance": "default",
+  "identity": {
+    "record": "Character.leon_navarro",
+    "display_name": "",
+    "voice_tag": "",
+    "affiliation": ""
+  },
+  "loadout": [
+    "item:113273796912"
+  ],
+  "ai": {
+    "profile": "native:Character.q115_arasaka_atrium_melee_knife",
+    "action_map": "Corpo.Map",
+    "archetype_data": "Character.arasaka_agent_fmelee2rare_knife_ma_rare_inline4",
+    "attitude_group": "neutral",
+    "reaction_preset": "ReactionPresets.Ganger_Aggressive",
+    "rarity": "NPCRarity.Elite",
+    "power_level": null,
+    "health_multiplier": null
+  },
+  "refit_clothing": true
+}

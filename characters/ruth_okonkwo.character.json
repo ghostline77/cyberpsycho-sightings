@@ -1,0 +1,82 @@
+{
+  "format": "ghostline-character",
+  "version": 1,
+  "id": "ruth_okonkwo",
+  "name": "Ruth Okonkwo",
+  "revision": 9,
+  "template": "female_fat",
+  "namespace": "mod\\characters\\ruth_okonkwo",
+  "catalogue": {
+    "format": "ghostline-items",
+    "version": 1,
+    "sources": {
+      "clothing_source_identity": "14807ea05db00c3b098cfdc9b7bacf4aa54fe1e55fe0729789f01b9562517259",
+      "game_version": "2.5",
+      "language": "en-us",
+      "props_names_file": "usedhashes.kark",
+      "props_prefixes": "[\"base\\\\environment\\\\\",\"ep1\\\\environment\\\\\",\"base\\\\items\\\\\",\"ep1\\\\items\\\\\",\"base\\\\gameplay\\\\devices\\\\\",\"ep1\\\\gameplay\\\\devices\\\\\",\"base\\\\meshes\\\\\",\"ep1\\\\meshes\\\\\",\"base\\\\props\\\\\",\"ep1\\\\props\\\\\",\"base\\\\prefabs\\\\\",\"ep1\\\\prefabs\\\\\"]",
+      "props_source_identity": "14807ea05db00c3b098cfdc9b7bacf4aa54fe1e55fe0729789f01b9562517259",
+      "tweak_names_file": "tweakdbstr.kark",
+      "tweakdb_file": "tweakdb_ep1.bin"
+    },
+    "identity": "b0dd4f9e63a45315e76a3f2e949623fb1043d0eaee7e54860ca6412ac53195ea"
+  },
+  "appearances": [
+    {
+      "id": "default",
+      "name": "Default",
+      "choices": {
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#armsCustomizationOptions/9": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#armsCustomizationOptions/9/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#bodyCustomizationOptions/0": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#bodyCustomizationOptions/0/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#bodyCustomizationOptions/72": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#bodyCustomizationOptions/72/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/184": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/184/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/186": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/186/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/200": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/200/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/258": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/258/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/42": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/42/options/47",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/6": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/6/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/90": "base/gameplay/gui/fullscreen/main_menu/female_cco.inkcharcustomization#headCustomizationOptions/90/definitions/11"
+      },
+      "equipment": {
+        "Clo_Feet": "base\\gameplay\\items\\equipment\\feet\\player_feet_item.ent#s1_boots_06_old_01_&Female",
+        "Clo_InnerChest": "base\\gameplay\\items\\equipment\\torso\\player_inner_torso_item.ent#t1_shirt_02_old_01_&Female&TPP&Full",
+        "Clo_Legs": "base\\gameplay\\items\\equipment\\legs\\player_legs_item.ent#l1_pants_20_old_01_&Female",
+        "Clo_OuterChest": "ep1\\characters\\garment\\citizen_casual\\torso\\t2_156_wa_hood__sweater.ent#"
+      },
+      "shapes": {
+        "ears": 3,
+        "eyes": 3,
+        "jaw": 5,
+        "nose": 6
+      },
+      "mesh_overrides": {
+        "ep1\\characters\\garment\\citizen_casual\\torso\\t2_156_hood__sweater\\t2_156_wa_hood__sweater.mesh": {
+          "appearance": "red"
+        }
+      },
+      "native_head": "head_h0_057_waf_b__middle",
+      "skin_tone": "05_bl_espresso"
+    }
+  ],
+  "active_appearance": "default",
+  "identity": {
+    "record": "Character.ruth_okonkwo",
+    "display_name": "",
+    "voice_tag": "",
+    "affiliation": ""
+  },
+  "loadout": [
+    "item:130953625907"
+  ],
+  "ai": {
+    "profile": "native:Character.arasaka_2020agent_shotgun2_2020tactician_ma",
+    "action_map": "Corpo.Map",
+    "archetype_data": "ArchetypeData.ShotgunnerT2",
+    "attitude_group": "neutral",
+    "reaction_preset": "ReactionPresets.Ganger_Aggressive",
+    "rarity": "NPCRarity.Elite",
+    "power_level": null,
+    "health_multiplier": null
+  },
+  "refit_clothing": true
+}

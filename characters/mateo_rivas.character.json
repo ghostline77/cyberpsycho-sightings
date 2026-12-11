@@ -1,0 +1,86 @@
+{
+  "format": "ghostline-character",
+  "version": 1,
+  "id": "mateo_rivas",
+  "name": "Mateo “Double” Rivas",
+  "revision": 19,
+  "template": "male_big",
+  "namespace": "mod\\characters\\mateo_rivas",
+  "catalogue": {
+    "format": "ghostline-items",
+    "version": 1,
+    "sources": {
+      "clothing_source_identity": "14807ea05db00c3b098cfdc9b7bacf4aa54fe1e55fe0729789f01b9562517259",
+      "game_version": "2.5",
+      "language": "en-us",
+      "props_names_file": "usedhashes.kark",
+      "props_prefixes": "[\"base\\\\environment\\\\\",\"ep1\\\\environment\\\\\",\"base\\\\items\\\\\",\"ep1\\\\items\\\\\",\"base\\\\gameplay\\\\devices\\\\\",\"ep1\\\\gameplay\\\\devices\\\\\",\"base\\\\meshes\\\\\",\"ep1\\\\meshes\\\\\",\"base\\\\props\\\\\",\"ep1\\\\props\\\\\",\"base\\\\prefabs\\\\\",\"ep1\\\\prefabs\\\\\"]",
+      "props_source_identity": "14807ea05db00c3b098cfdc9b7bacf4aa54fe1e55fe0729789f01b9562517259",
+      "tweak_names_file": "tweakdbstr.kark",
+      "tweakdb_file": "tweakdb_ep1.bin"
+    },
+    "identity": "b0dd4f9e63a45315e76a3f2e949623fb1043d0eaee7e54860ca6412ac53195ea"
+  },
+  "appearances": [
+    {
+      "id": "default",
+      "name": "Default",
+      "choices": {
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#armsCustomizationOptions/6": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#armsCustomizationOptions/6/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#bodyCustomizationOptions/0": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#bodyCustomizationOptions/0/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/164": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/164/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/166": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/166/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/180": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/180/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/196": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/196/options/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/197": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/197/definitions/24",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/311": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/311/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/42": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/42/options/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/6": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/6/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/80": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/80/definitions/24"
+      },
+      "equipment": {
+        "Clo_Feet": "base\\characters\\garment\\citizen_casual\\feet\\s1_077_mb_boot__blackwater.ent#",
+        "Clo_InnerChest": "base\\characters\\garment\\citizen_service\\torso\\t1_095_ma_shirt__worker_01.ent#",
+        "Clo_LeftArm": "base\\characters\\garment\\citizen_casual\\arms\\a0_009_mb_arms__strongarms_l.ent#",
+        "Clo_Legs": "base\\characters\\garment\\gang_nomad\\legs\\l1_021_mb_pants__cargo_computer.ent#",
+        "Clo_OuterChest": "base\\characters\\garment\\gang_scavenger\\torso\\t2_061_vest__tactical\\t2_061_mb_vest__tactical.mesh#orange",
+        "Clo_RightArm": "base\\characters\\garment\\citizen_casual\\arms\\a0_009_mb_arms__strongarms_r.ent#"
+      },
+      "shapes": {
+        "ears": 6,
+        "eyes": 8,
+        "jaw": 12,
+        "mouth": 7,
+        "nose": 14
+      },
+      "native_head": "head_h0_010_mb_c__middle",
+      "skin_tone": "03_ca_senna",
+      "mesh_overrides": {
+        "7572987293553709085": {
+          "appearance": "yellow_dye"
+        }
+      }
+    }
+  ],
+  "active_appearance": "default",
+  "identity": {
+    "record": "Character.mateo_rivas",
+    "display_name": "",
+    "voice_tag": "",
+    "affiliation": ""
+  },
+  "loadout": [
+    "item:103296282677"
+  ],
+  "ai": {
+    "profile": "native:Character.generic_gunner_gunner3_hmg_mb_elite",
+    "action_map": "Gang.Map",
+    "archetype_data": "Character.generic_gunner_gunner3_hmg_mb_elite_inline4",
+    "attitude_group": "neutral",
+    "reaction_preset": "ReactionPresets.Ganger_Aggressive",
+    "rarity": "NPCRarity.Elite",
+    "power_level": null,
+    "health_multiplier": null
+  },
+  "refit_clothing": true
+}

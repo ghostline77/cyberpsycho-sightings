@@ -1,0 +1,91 @@
+{
+  "format": "ghostline-character",
+  "version": 1,
+  "id": "elias_mercer",
+  "name": "Elias “Orderly” Mercer",
+  "revision": 13,
+  "template": "male_average_npc",
+  "namespace": "mod\\characters\\elias_mercer",
+  "catalogue": {
+    "format": "ghostline-items",
+    "version": 1,
+    "sources": {
+      "clothing_source_identity": "14807ea05db00c3b098cfdc9b7bacf4aa54fe1e55fe0729789f01b9562517259",
+      "game_version": "2.5",
+      "language": "en-us",
+      "props_names_file": "usedhashes.kark",
+      "props_prefixes": "[\"base\\\\environment\\\\\",\"ep1\\\\environment\\\\\",\"base\\\\items\\\\\",\"ep1\\\\items\\\\\",\"base\\\\gameplay\\\\devices\\\\\",\"ep1\\\\gameplay\\\\devices\\\\\",\"base\\\\meshes\\\\\",\"ep1\\\\meshes\\\\\",\"base\\\\props\\\\\",\"ep1\\\\props\\\\\",\"base\\\\prefabs\\\\\",\"ep1\\\\prefabs\\\\\"]",
+      "props_source_identity": "14807ea05db00c3b098cfdc9b7bacf4aa54fe1e55fe0729789f01b9562517259",
+      "tweak_names_file": "tweakdbstr.kark",
+      "tweakdb_file": "tweakdb_ep1.bin"
+    },
+    "identity": "b0dd4f9e63a45315e76a3f2e949623fb1043d0eaee7e54860ca6412ac53195ea"
+  },
+  "appearances": [
+    {
+      "id": "default",
+      "name": "Default",
+      "choices": {
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#armsCustomizationOptions/6": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#armsCustomizationOptions/6/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#bodyCustomizationOptions/0": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#bodyCustomizationOptions/0/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/11": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/11/options/40",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/164": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/164/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/166": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/166/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/180": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/180/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/196": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/196/options/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/197": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/197/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/311": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/311/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/42": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/42/options/40",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/6": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/6/definitions/0",
+        "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/83": "base/gameplay/gui/fullscreen/main_menu/male_cco.inkcharcustomization#headCustomizationOptions/83/definitions/0"
+      },
+      "equipment": {
+        "Clo_Accessories": "base\\characters\\garment\\npc_instances\\inst_parade_ma\\i1_104_ma_wrist__tennis_inst.mesh#white",
+        "Clo_InnerChest": "base\\gameplay\\items\\equipment\\torso\\player_inner_torso_item.ent#t1_shirt_02_q201_space_hospital_&Male&TPP&Full",
+        "Clo_Legs": "base\\gameplay\\items\\equipment\\legs\\player_legs_item.ent#l1_pants_15_q201_space_hospital_shoes_&Male",
+        "Clo_OuterChest": "base\\gameplay\\items\\equipment\\torso\\player_outer_torso_item.ent#t2_vest_04_basic_01_&Male&TPP"
+      },
+      "shapes": {
+        "ears": 7,
+        "eyes": 10,
+        "jaw": 14,
+        "nose": 12
+      },
+      "mesh_overrides": {
+        "12107912811820361707": {
+          "appearance": "black"
+        },
+        "15648363989154918771": {
+          "appearance": "quest_space_hospital"
+        },
+        "base\\characters\\garment\\npc_instances\\inst_parade_ma\\i1_104_ma_wrist__tennis_inst.mesh": {
+          "appearance": "white"
+        }
+      },
+      "native_head": "head_h0_010_ma_c__middle",
+      "skin_tone": "02_ca_limestone"
+    }
+  ],
+  "active_appearance": "default",
+  "identity": {
+    "record": "Character.elias_mercer",
+    "display_name": "",
+    "voice_tag": "",
+    "affiliation": ""
+  },
+  "loadout": [
+    "item:109373825798",
+    "item:113273796912"
+  ],
+  "ai": {
+    "profile": "native:Character.generic_merc_ranged2_ajax_ma",
+    "action_map": "Gang.Map",
+    "archetype_data": "ArchetypeData.GenericRangedT2",
+    "attitude_group": "neutral",
+    "reaction_preset": "ReactionPresets.Ganger_Aggressive",
+    "rarity": "NPCRarity.Elite",
+    "power_level": null,
+    "health_multiplier": null
+  },
+  "refit_clothing": true
+}
