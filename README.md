@@ -42,8 +42,8 @@ readback passed; in-game appearance, animation and combat remain unverified.
 Districts and arena types are provisional. No exact sites, coordinates, scene
 graphs, playable quest manifests or installable series package are selected yet.
 The first walkthrough and dialogue drafts are ready for review; they are not
-implemented quests. Game access, scouting, GPU previews and playtesting are on
-hold until the user explicitly confirms the GPU is free.
+implemented quests. Coordinate GPU availability with the user before game access,
+scouting, GPU previews or playtesting; respect any active GPU reservation.
 Scout two candidates per character, beginning with Ruth and Elias because their
 concepts depend most on usable enclosed spaces.
 

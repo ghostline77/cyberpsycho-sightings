@@ -3,8 +3,9 @@
 Status: first review draft, 2026-12-14. These documents describe intended player
 experience, not implemented quest graphs or confirmed runtime behaviour.
 
-The GPU is reserved. No game launch, Game Scout session, GPU preview or playtest
-is part of this planning pass. Wait for the user to explicitly release the GPU.
+These drafts were prepared offline. Game launches, Game Scout sessions, GPU
+previews and playtests require GPU availability; respect the user's active
+reservations and wait for an explicit release when the GPU is reserved.
 
 ## Walkthroughs
 

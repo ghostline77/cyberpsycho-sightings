@@ -4,8 +4,8 @@ These are provisional district and arena briefs, not selected sites or claims
 that specific accessible buildings exist. Use Game Scout to find two candidates
 per character before committing exact coordinates or world placements.
 Use the [encounter walkthroughs and shared flow](series-outline.md) to understand
-what each candidate must support. Scouting is on hold until the user explicitly
-confirms the GPU is free.
+what each candidate must support. Confirm GPU availability before using Game Scout
+and respect any active reservation.
 
 | Character | District | Setting | Arena shape |
 | --- | --- | --- | --- |
