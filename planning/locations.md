@@ -1,8 +1,10 @@
 # Rough location plan
 
-These are provisional district and arena briefs, not selected sites or claims
-that specific accessible buildings exist. Use Game Scout to find two candidates
-per character before committing exact coordinates or world placements.
+These are provisional district and arena briefs. The
+[2026-12-14 scouting pass](scouting-2026-12-14.md) records one preferred candidate
+per character, weaker alternatives and rejected hostile sites, with saved camera
+poses in [the manifest](scouting-candidates.json). They are not final world placements.
+Compare further alternatives where the preferred site's remaining checks fail.
 Use the [encounter walkthroughs and shared flow](series-outline.md) to understand
 what each candidate must support. Confirm GPU availability before using Game Scout
 and respect any active reservation.
@@ -10,6 +12,8 @@ and respect any active reservation.
 Outdoor arenas are sufficient: enterable buildings are optional. Existing vanilla
 quest sites are eligible, with our encounter gated on completion of the relevant
 quest. Check post-quest world state and remaining activity before final selection.
+Reject sites where NPCs react aggressively during scouting; a hypothetical future
+completion gate does not rescue them for this shortlist.
 
 | Character | District | Setting | Arena shape |
 | --- | --- | --- | --- |

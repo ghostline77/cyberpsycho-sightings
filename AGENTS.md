@@ -8,6 +8,9 @@
   Treat visual direction as intent, not proof that every accessory is implemented.
 - Keep district and arena decisions in `planning/locations.md`. Use Game Scout
   to validate exact locations before authoring world placements.
+- Outdoor arenas are acceptable; interiors are optional. Vanilla quest sites may
+  use completion gates, but reject sites with aggressive NPC reactions during
+  scouting. Keep rejected sites separate from the preferred shortlist.
 - Keep generated previews, exports, extracted resources and local captures in
   ignored output directories. Do not commit native game binaries.
 - Changes to the builder, renderer, refitter or scout belong in their own repos.

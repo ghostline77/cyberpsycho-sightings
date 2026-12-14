@@ -25,7 +25,11 @@ quest in `ghostline77/test-quests`.
   proposed rewards, finale unlock and future acceptance scenarios.
 - [Vanilla reference audit](planning/vanilla-reference.md) distinguishes investigation-led
   reveals from information follow-up after combat.
-- [Rough locations](planning/locations.md) contains the briefs for Game Scout.
+- [Location plan](planning/locations.md) contains the arena briefs and scouting policy.
+- [Scouting shortlist](planning/scouting-2026-12-14.md) records six preferred sites,
+  alternatives, rejected hostile sites and the checks still needed.
+- [Candidate manifest](planning/scouting-candidates.json) preserves Game Scout IDs
+  and saved camera coordinates.
 - [Latest export receipt](planning/character-exports.json) identifies the reviewed source revisions and export jobs.
 
 The character JSON is authoritative for the actual authored appearance and
@@ -39,13 +43,15 @@ All six character projects have been authored and re-exported. Exported project
 snapshots were checked against the saved inputs on 2026-12-11. Native resource
 readback passed; in-game appearance, animation and combat remain unverified.
 
-Districts and arena types are provisional. No exact sites, coordinates, scene
-graphs, playable quest manifests or installable series package are selected yet.
+The first live scouting pass has a preferred candidate for each character, with
+saved coordinates and views. Final site selection, ground placements, scene
+graphs, playable quest manifests and an installable series package remain open.
 The first walkthrough and dialogue drafts are ready for review; they are not
 implemented quests. Coordinate GPU availability with the user before game access,
 scouting, GPU previews or playtesting; respect any active GPU reservation.
-Scout two candidates per character, beginning with Ruth and Elias because their
-concepts depend most on usable enclosed spaces.
+Outdoor arenas are acceptable, and existing vanilla quest sites may use completion
+gates. Reject locations with aggressive NPC reactions during scouting. Review the
+preferred sites and resolve access, activity and AI checks before world authoring.
 
 ## Edit the characters
 
@@ -69,6 +75,6 @@ Do not commit extracted game resources or generated install files.
 ## Tooling
 
 Character authoring uses Character Builder and its Renderer/Refitter dependencies.
-Exact location selection will use [Game Scout](https://github.com/ghostline77/game-scout).
+Location scouting uses [Game Scout](https://github.com/ghostline77/game-scout).
 Quest production will use the standalone Quest Builder and Quest Core once a
 suitable playable site is established. Keep tooling fixes in their owning repos.

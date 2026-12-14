@@ -30,6 +30,11 @@ presentation order, not a required route across the city. Completing a case mean
 resolving its boss, fulfilling that case's required follow-up, and sending Regina
 the report. Merely entering an area or picking up a document is not completion.
 
+The [location shortlist](scouting-2026-12-14.md) proposes completion gates for
+reused vanilla quest sites. Those gates can delay an individual case's availability;
+the first five still have no required order relative to one another. The exact
+sites and native completion conditions remain unimplemented and unverified.
+
 After the five reports, Regina identifies the closed annex and sends the lead
 for Elias. Optional discoveries add report detail but do not lock the finale.
 There is no requirement to spare a particular person to preserve the story.

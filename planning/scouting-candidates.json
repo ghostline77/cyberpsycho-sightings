@@ -1,0 +1,412 @@
+{
+  "schema_version": 1,
+  "scouted_on": "2026-12-14",
+  "coordinate_kind": "active_camera_origin_not_actor_spawn",
+  "validation": "visual_scouting_only",
+  "candidates": [
+    {
+      "id": "mateo_a",
+      "character": "Mateo",
+      "status": "alternate",
+      "name": "Lousy Kleppers warehouse",
+      "proposed_vanilla_completion_gate": "Lousy Kleppers",
+      "notes": "Interior rack maze; access and heavy-frame routes unresolved.",
+      "viewpoints": [
+        {
+          "id": "viewpoint_7da869a204c3434385d9b61c78c45cae",
+          "name": "Mateo A - Lousy Kleppers warehouse floor",
+          "camera_pose": {
+            "x": -1343,
+            "y": 2757.001,
+            "z": 8.9,
+            "yaw": 180.0,
+            "pitch": -0.128
+          },
+          "image_id": "image_f93aa4b3ddeb4776b0d6fed2efac12c8",
+          "notes": "Racks, pillars, workbench, machinery and visible stair. Gig completion gate needed. Teleported inside; normal access and heavy NPC navigation untested."
+        },
+        {
+          "id": "viewpoint_9ac3ccfc235d4c73aa300082916f9e84",
+          "name": "Mateo A - warehouse rack flank",
+          "camera_pose": {
+            "x": -1343.0,
+            "y": 2757.001,
+            "z": 8.9,
+            "yaw": 90.0,
+            "pitch": -0.188
+          },
+          "image_id": "image_03689622738e47cf8ddbfc058ff50433",
+          "notes": "Rack rows and crate stacks provide alternate sightlines on ground floor. Shutter state, gang activity and exits require post-gig checks."
+        }
+      ],
+      "location_id": "location_52485a9df6f74c7487061eb61141f1ef"
+    },
+    {
+      "id": "mateo_b",
+      "character": "Mateo",
+      "status": "preferred",
+      "name": "Northside courier freight yard",
+      "proposed_vanilla_completion_gate": "Many Ways to Skin a Cat",
+      "notes": "Outdoor container and vehicle lanes; no aggressive reaction observed.",
+      "viewpoints": [
+        {
+          "id": "viewpoint_090ee349a0844b70823e9bb98789d269",
+          "name": "Mateo B - Revere Courier freight yard approach",
+          "camera_pose": {
+            "x": -1382.0,
+            "y": 2370.0,
+            "z": 8.5,
+            "yaw": 270.0,
+            "pitch": -0.036
+          },
+          "image_id": "image_80568f9f085e45d69059639274b73673",
+          "notes": "Many Ways to Skin a Cat site. Open freight lane, container stacks, truck, wreck and low service building. Candidate preferred over indoor A; gate on gig."
+        },
+        {
+          "id": "viewpoint_22994ce910b44b90be54373db78e955d",
+          "name": "Mateo B - container and vehicle cover",
+          "camera_pose": {
+            "x": -1362.001,
+            "y": 2377.002,
+            "z": 8.418,
+            "yaw": 270.001,
+            "pitch": -0.239
+          },
+          "image_id": "image_63838eefdb9b4310b8a9e304c8ceb4ba",
+          "notes": "Main lane reached by collision-checked street-height movement after sidestepping service building. Containers and wrecks split firing space. Heavy frame flanks still untested."
+        }
+      ],
+      "location_id": "location_53134ba0175648eeb3de029f273c1918"
+    },
+    {
+      "id": "mara_a",
+      "character": "Mara",
+      "status": "preferred",
+      "name": "Arroyo upper parking court",
+      "proposed_vanilla_completion_gate": null,
+      "notes": "Near Breaking News marker. No aggressive reaction observed; checkpoint props and two flanks need work.",
+      "viewpoints": [
+        {
+          "id": "viewpoint_f5a0a43797b74149b0a6a94f986ea59e",
+          "name": "Mara A - Breaking News area parking court",
+          "camera_pose": {
+            "x": -261.83,
+            "y": -1688.644,
+            "z": 14.07,
+            "yaw": 0.0,
+            "pitch": -0.065
+          },
+          "image_id": "image_5ee65a11bc1240819033950233a99a13",
+          "notes": "Broad parking court with barriers, wrecks, planters and raised walkway. Civilians visible; more cover may be needed. Near gig marker, exact quest footprint unverified."
+        },
+        {
+          "id": "viewpoint_9126beb20e414eee83863e2b32be260e",
+          "name": "Mara A - quiet parking court boundary",
+          "camera_pose": {
+            "x": -261.83,
+            "y": -1688.643,
+            "z": 14.07,
+            "yaw": 90.0,
+            "pitch": -0.007
+          },
+          "image_id": "image_90beb9ff8c854f1093a530cbfd0d812c",
+          "notes": "Upper parking edge with low wall, rail, barrels and nearby stairs. No aggressive NPC reaction observed on return. Primary Mara candidate; add checkpoint cover and verify two flanks."
+        }
+      ],
+      "location_id": "location_059c0f2c0e9a4902b81e42b2be70281f"
+    },
+    {
+      "id": "mara_b",
+      "character": "Mara",
+      "status": "rejected",
+      "name": "Cytech factory checkpoint",
+      "proposed_vanilla_completion_gate": "Severance Package",
+      "notes": "Aggressive armed NPC reaction during scouting. Rejected under user criterion.",
+      "viewpoints": [
+        {
+          "id": "viewpoint_208fcbfbda524a18a687dc0a66640787",
+          "name": "Mara B - Cytech factory checkpoint",
+          "camera_pose": {
+            "x": -706.5,
+            "y": -1386.7,
+            "z": 9.5,
+            "yaw": 270.0,
+            "pitch": 0.001
+          },
+          "image_id": "image_336c623f589940d5b4b2b3d2f2ba4219",
+          "notes": "Severance Package entrance: guard booth, raised barrier, traffic funnel and factory fence. Best checkpoint visual fit. Gate after gig; road spillover and active guard need checks."
+        },
+        {
+          "id": "viewpoint_2f991acc1c424c92bab343d12f655500",
+          "name": "Mara B - booth and van flank",
+          "camera_pose": {
+            "x": -699.5,
+            "y": -1386.7,
+            "z": 9.5,
+            "yaw": 180.0,
+            "pitch": 0.001
+          },
+          "image_id": "image_d758c9cf5ccc48249a4dbdcdc5928d18",
+          "notes": "Street-height lateral move around booth reveals van cover and tight passage. Armed NPC present now. Need two navigable flanks in post-gig state; not yet proven."
+        }
+      ],
+      "location_id": "location_4f7f10765e1a4cf79d5dfe3a4d36c877"
+    },
+    {
+      "id": "imani_a",
+      "character": "Imani",
+      "status": "fallback",
+      "name": "Kabuki equipment roof",
+      "proposed_vanilla_completion_gate": null,
+      "notes": "Access unknown; split roof levels constrain routes. Near Last Login and All Foods.",
+      "viewpoints": [
+        {
+          "id": "viewpoint_8ca38f5eb2d347ecbd7a2d5ae038e5c2",
+          "name": "Imani A - Kabuki equipment roof fallback",
+          "camera_pose": {
+            "x": -1080.0,
+            "y": 2160.0,
+            "z": 27.0,
+            "yaw": 90.0,
+            "pitch": -15.103
+          },
+          "image_id": "image_96234ab2a49644069e4d51cae39139c7",
+          "notes": "Ducts, fans and stepped parapets near Last Login and All Foods. Access unknown and split levels may constrain AI; fallback only. View is above roof, not an actor placement."
+        }
+      ],
+      "location_id": "location_e5ca419bf9b94d02806e6addec5d97f8"
+    },
+    {
+      "id": "imani_b",
+      "character": "Imani",
+      "status": "preferred",
+      "name": "Kabuki underpass service court",
+      "proposed_vanilla_completion_gate": null,
+      "notes": "Service bays, containers and cooling fans. No aggressive reaction observed. Add relay equipment.",
+      "viewpoints": [
+        {
+          "id": "viewpoint_f129992cfa574e00ae1316dce4f68e79",
+          "name": "Imani B - underpass service court",
+          "camera_pose": {
+            "x": -984.214,
+            "y": 2069.914,
+            "z": 14.361,
+            "yaw": 90.0,
+            "pitch": -0.267
+          },
+          "image_id": "image_c81e2ba2b9f246beabf918b0ca1dbd0c",
+          "notes": "Ground-level service bays, stacked containers and large support wall break LOS. Candidate for temporary relay equipment; no existing relay observed. Pedestrian on road; quest ownership unverified."
+        },
+        {
+          "id": "viewpoint_eac5806a99ae4aadaacdafd94868e5f1",
+          "name": "Imani B - service bays and barriers",
+          "camera_pose": {
+            "x": -984.214,
+            "y": 2069.913,
+            "z": 14.361,
+            "yaw": 270.001,
+            "pitch": -0.393
+          },
+          "image_id": "image_05b93411aa8243feb534340fc6043f75",
+          "notes": "Opposite view shows cooling fans, covered bay lane, barriers and container corner. Proposed relay panel can sit on service wall. Normal walking and AI routes still need tests."
+        }
+      ],
+      "location_id": "location_1e03a09eb8c24ac88b8ae455d34ba4a9"
+    },
+    {
+      "id": "leon_a",
+      "character": "Leon",
+      "status": "preferred",
+      "name": "Olive Branch garage passage",
+      "proposed_vanilla_completion_gate": "Olive Branch",
+      "notes": "Covered passage, loading ledge and steps. No aggressive reaction observed. Complete loop unproven.",
+      "viewpoints": [
+        {
+          "id": "viewpoint_61c74455f31a475689ec9ed6ba90e80e",
+          "name": "Leon A - Olive Branch garage service passage",
+          "camera_pose": {
+            "x": -565.7,
+            "y": 689.4,
+            "z": 36.15,
+            "yaw": 89.998,
+            "pitch": -0.323
+          },
+          "image_id": "image_53f18ce7ee6341aca1c9940683322571",
+          "notes": "Sunken garage court connects to street via covered service passage, loading ledge and steps. Garage shutter closed; no interior required. Gate after Olive Branch."
+        },
+        {
+          "id": "viewpoint_ace75db7e2ae4819b9214463b0e67ac9",
+          "name": "Leon A - street exit and loading ledge",
+          "camera_pose": {
+            "x": -575.7,
+            "y": 689.4,
+            "z": 36.069,
+            "yaw": 89.996,
+            "pitch": -0.612
+          },
+          "image_id": "image_2a73ffd59b0349c5a8e77f8f02c8c4a2",
+          "notes": "Collision-checked 10m move along lower passage. Open street exit; ledge ramp is a leaning pallet, not proven AI path. Civilians and street spillover remain concerns."
+        }
+      ],
+      "location_id": "location_de20c5130d47431fa0785d7c3899f7da"
+    },
+    {
+      "id": "leon_b",
+      "character": "Leon",
+      "status": "rejected",
+      "name": "We Have Your Wife service court",
+      "proposed_vanilla_completion_gate": "We Have Your Wife",
+      "notes": "Aggressive armed gang reaction during scouting. Rejected under user criterion.",
+      "viewpoints": [
+        {
+          "id": "viewpoint_9a3e76f6271945809ba313b4a1b84e9a",
+          "name": "Leon B - We Have Your Wife service court stairs",
+          "camera_pose": {
+            "x": -272,
+            "y": 1618.7,
+            "z": 43,
+            "yaw": 0.0,
+            "pitch": 0.0
+          },
+          "image_id": "image_822f48290a244ca48d5e37c05402c09f",
+          "notes": "Fenced court under elevated structure with stairs, overhead pipes and upper service ledge. Street gate closed now and armed gang present. Gate after gig; check gate persistence."
+        },
+        {
+          "id": "viewpoint_3a674b69dfb040c3ad61322523bfdc9f",
+          "name": "Leon B - tank and stacked material lane",
+          "camera_pose": {
+            "x": -272.0,
+            "y": 1618.7,
+            "z": 43.0,
+            "yaw": 269.967,
+            "pitch": 0.0
+          },
+          "image_id": "image_9500c41326c84ca98a3197875048e42d",
+          "notes": "Court has tank, pallet stacks, van and building corners. Potential short chase turns but loop and stairs AI untested. Explosive tank is a balancing risk."
+        }
+      ],
+      "location_id": "location_9688de8d0543489a924e4c8d22016f08"
+    },
+    {
+      "id": "ruth_a",
+      "character": "Ruth",
+      "status": "fallback",
+      "name": "Vista del Rey covered frontage",
+      "proposed_vanilla_completion_gate": null,
+      "notes": "Long colonnade beside public street. Weaker setting and traffic separation.",
+      "viewpoints": [
+        {
+          "id": "viewpoint_b32f909d744349f8936409422e2e56ef",
+          "name": "Ruth A - Vista del Rey covered frontage fallback",
+          "camera_pose": {
+            "x": -1213.996,
+            "y": -614.998,
+            "z": 9.527,
+            "yaw": 269.998,
+            "pitch": -0.846
+          },
+          "image_id": "image_4d3091035bd94a11a80e9bda18f834a3",
+          "notes": "Quiet during traverse, long colonnade with heavy pillars and planters. Public street nearby; no courtyard or stairs found. Fallback only, residential context needs dressing."
+        }
+      ],
+      "location_id": "location_c1db1de86c5846bdbcfe742c7f237d0a"
+    },
+    {
+      "id": "ruth_b",
+      "character": "Ruth",
+      "status": "preferred",
+      "name": "Vista del Rey sheltered back court",
+      "proposed_vanilla_completion_gate": null,
+      "notes": "Pillars, vehicles and low frontage. No aggressive reaction observed. People and burning wreck present.",
+      "viewpoints": [
+        {
+          "id": "viewpoint_ea7f0c97b6624d8c80f4f022879810d3",
+          "name": "Ruth B - sheltered residential parking court",
+          "camera_pose": {
+            "x": -1109.047,
+            "y": -741.55,
+            "z": 9.853,
+            "yaw": 0.001,
+            "pitch": -0.177
+          },
+          "image_id": "image_f72ad365edd44aae942acf6602277dc9",
+          "notes": "Pillars, parked cars, planters and rough frontage below elevated road. No aggressive reaction observed. People and burning wreck present; activity ownership and civilians need checks."
+        },
+        {
+          "id": "viewpoint_b6dced7270f140abb71650a6819d4bda",
+          "name": "Ruth B - residential frontage and substation boundary",
+          "camera_pose": {
+            "x": -1109.047,
+            "y": -741.55,
+            "z": 9.854,
+            "yaw": 90.001,
+            "pitch": -0.162
+          },
+          "image_id": "image_ab864d4ce45f4c6e976c9733acc37e46",
+          "notes": "People remain nonaggressive beside parked car; worker and low frontage by fenced substation. Potential ledger on service table. No open rooms or condemned status established."
+        }
+      ],
+      "location_id": "location_c6ad556160ac4b24b449cdd69205546b"
+    },
+    {
+      "id": "elias_a",
+      "character": "Elias",
+      "status": "preferred",
+      "name": "Sequoia ward service yard",
+      "location_id": "location_5891c18c729c455f97eacae55c6613fc",
+      "proposed_vanilla_completion_gate": "Cuckoo's Nest",
+      "notes": "Outdoor service lane and forecourt; no aggressive reaction observed during earlier pass. Civilians present. No interior needed.",
+      "viewpoints": [
+        {
+          "id": "viewpoint_61be77e9b8364f9d8929e872643462cc",
+          "name": "Elias A - San Amaro service court approach",
+          "camera_pose": {
+            "x": 663.125,
+            "y": -1388.836,
+            "z": 29.29,
+            "yaw": 269.998,
+            "pitch": -0.261
+          },
+          "image_id": "image_f24220214b0b479992a3a1b73eae6888",
+          "notes": "Ground-height service court by Cuckoo Nest area anchor. Medical containers, van, cover and raised service entrance observed. Door not entered; normal access and NPC navigation unverified. Existing vanilla gig conflict must be resolved; not selected."
+        },
+        {
+          "id": "viewpoint_f50e198a80844ac0aa82b748c1cf92fe",
+          "name": "Elias A - outdoor combat lane",
+          "camera_pose": {
+            "x": 643.125,
+            "y": -1388.812,
+            "z": 29.219,
+            "yaw": 269.931,
+            "pitch": -0.318
+          },
+          "image_id": "image_2f5204c6572c4dc383fb3ef6c0bdd9ea",
+          "notes": "Street-height view into ward service yard. Medical carts, cases and van provide cover. Outdoor candidate; gate after Cuckoo Nest completion. NPC navigation untested."
+        },
+        {
+          "id": "viewpoint_c8b59685e48b4cc190a8cc4e086bf6f8",
+          "name": "Elias A - entrance forecourt",
+          "camera_pose": {
+            "x": 643.113,
+            "y": -1398.812,
+            "z": 29.219,
+            "yaw": 269.933,
+            "pitch": -0.345
+          },
+          "image_id": "image_4ade7de0133b46aba8ee8847e84c2840",
+          "notes": "Outdoor steps, planters and benches beside service lane. Civilians currently present. Interior optional; activity and combat navigation need testing."
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    "Outdoor arenas acceptable; interiors optional",
+    "Existing vanilla quest sites may require completion gates",
+    "Reject sites showing aggressive NPC reactions during scouting"
+  ],
+  "limits": [
+    "No normal walking, NPC navigation, combat or post-quest state validation",
+    "No world placements, quest gates or gameplay were authored",
+    "Quiet during this visit does not guarantee absence of future ambient activity"
+  ]
+}
