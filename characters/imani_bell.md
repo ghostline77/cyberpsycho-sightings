@@ -31,5 +31,6 @@ pursuing her between connected maintenance spaces should define the fight.
 Kabuki, Watson. See the [location brief](../planning/locations.md#imani--kabuki-watson).
 
 Discovery and evidence should connect the interrupted emergency service to the
-calls she hears and the contractor's refusal to help. Exact devices, dialogue,
-evidence text and outcome handling remain to be authored.
+calls she hears and the contractor's refusal to help. The
+[draft walkthrough](../encounters/cps003_dead_air.md) covers dialogue, the intended
+uplink interaction and both outcomes. It still needs review, site selection and implementation.

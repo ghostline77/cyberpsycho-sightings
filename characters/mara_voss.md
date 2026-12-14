@@ -32,4 +32,5 @@ Santo Domingo. See the [location brief](../planning/locations.md#mara--arroyo-sa
 
 Barricades and an evacuation route should support her understanding of the
 scene. Evidence from the recorder can contradict the employer's account.
-Exact dialogue, evidence text and outcome handling remain to be authored.
+The [draft walkthrough](../encounters/cps002_friendly_fire.md) now covers dialogue,
+recorder recovery and both outcomes. It still needs review, site selection and implementation.

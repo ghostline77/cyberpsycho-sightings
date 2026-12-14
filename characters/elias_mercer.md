@@ -35,5 +35,6 @@ Coronado fringe, Santo Domingo. See the [location brief](../planning/locations.m
 
 His records make this the strongest finale candidate. They should connect the
 cases through the treatment contractor without dismissing the individuals' own
-histories. Exact series ordering, dialogue, evidence text and outcomes remain to
-be authored.
+histories. The [draft walkthrough](../encounters/cps006_discharge_papers.md) and
+[series outline](../planning/series-outline.md) now propose the unlock, exchange,
+archive and both outcomes. They still need review, site selection and implementation.

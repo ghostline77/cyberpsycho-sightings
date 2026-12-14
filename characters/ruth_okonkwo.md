@@ -34,5 +34,6 @@ Vista del Rey, Heywood. See the [location brief](../planning/locations.md#ruth--
 
 Abandoned belongings, house rules and demolition notices should establish what
 happened to the tenants. The relocation paperwork provides a lead toward the
-treatment programme. Exact dialogue, evidence text and outcome handling remain
-to be authored.
+treatment programme. The [draft walkthrough](../encounters/cps005_house_rules.md)
+covers exploration, the ledger and both outcomes. It still needs review, site
+selection and implementation.

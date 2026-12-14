@@ -19,6 +19,12 @@ quest in `ghostline77/test-quests`.
 
 - `characters/*.character.json` are the current editable Character Builder projects.
 - `characters/*.md` hold backstories, human details, visual direction and encounter concepts.
+- `encounters/*.md` contain the six draft player walkthroughs, including dialogue,
+  follow-up interactions and alive/dead reporting.
+- [Series outline](planning/series-outline.md) defines the shared flow, case connections,
+  proposed rewards, finale unlock and future acceptance scenarios.
+- [Vanilla reference audit](planning/vanilla-reference.md) distinguishes investigation-led
+  reveals from information follow-up after combat.
 - [Rough locations](planning/locations.md) contains the briefs for Game Scout.
 - [Latest export receipt](planning/character-exports.json) identifies the reviewed source revisions and export jobs.
 
@@ -35,6 +41,9 @@ readback passed; in-game appearance, animation and combat remain unverified.
 
 Districts and arena types are provisional. No exact sites, coordinates, scene
 graphs, playable quest manifests or installable series package are selected yet.
+The first walkthrough and dialogue drafts are ready for review; they are not
+implemented quests. Game access, scouting, GPU previews and playtesting are on
+hold until the user explicitly confirms the GPU is free.
 Scout two candidates per character, beginning with Ruth and Elias because their
 concepts depend most on usable enclosed spaces.
 

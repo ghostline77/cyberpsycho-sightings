@@ -35,4 +35,5 @@ The loading accident happened here. See the [location brief](../planning/locatio
 
 Discovery should establish an interrupted shift and the accident before the
 fight. Evidence should explain the implant debt and revoked treatment coverage.
-Exact dialogue, evidence text and outcome handling remain to be authored.
+The [draft walkthrough](../encounters/cps001_graveyard_shift.md) now covers dialogue,
+case-file follow-up and both outcomes. It still needs review, site selection and implementation.

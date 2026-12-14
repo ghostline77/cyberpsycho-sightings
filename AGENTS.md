@@ -15,3 +15,6 @@
   appearance, navigation, combat, streaming or save/load behaviour.
 - This is a conventional Cyberpsycho series, independent of the adult Goth Baddie
   test quest. Do not import its narrative or interactions.
+- Respect the user's GPU reservation. Do not launch or control the game, run GPU
+  previews, or playtest until the user explicitly says the GPU is free. Offline
+  text authoring, saved-resource inspection and CPU-only repository checks can continue.

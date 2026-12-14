@@ -32,5 +32,6 @@ behaviour, not an assumed consequence of the weapon loadout.
 commercial buildings in Japantown, Westbrook. See the [location brief](../planning/locations.md#leon--japantown-westbrook).
 
 His delivery route has become an endless circuit. Receipts and the parcel should
-explain the loop. Exact dialogue, evidence text and outcome handling remain to
-be authored.
+explain the loop. The [draft walkthrough](../encounters/cps004_last_delivery.md)
+covers the optional exchange, parcel inspection and both outcomes. It still
+needs review, site selection and implementation.
